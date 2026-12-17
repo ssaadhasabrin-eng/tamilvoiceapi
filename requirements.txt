@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+yt-dlp
+groq
+requests
+pydantic
